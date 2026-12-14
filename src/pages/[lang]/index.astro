@@ -298,55 +298,7 @@ const jsonLd = {
 		</section>
 
 
-		<section class="section-default">
-			<article class="grid grid-cols-1 gap-4 lg:flex">
-				<div class="lg:w-2/3">
-					<h2 class="pb-2 lg:pb-3">{t('ESPACE_CULTURE_TITRE')}</h2>
-					<p class="distinguished pb-3 lg:pb-12">{t('ESPACE_CULTURE_INTRO')}</p>
-					<p>
-						{t('ESPACE_CULTURE_DESC_PART1')}<br /><br />
-						{t('ESPACE_CULTURE_DESC_PART2')}<br /><br />
-						{t('ESPACE_CULTURE_DESC_PART3')}<br /><br />
-						{t('ESPACE_CULTURE_DESC_PART4')}<br /><br />
-						{t('ESPACE_CULTURE_DESC_PART5')}
-					</p>
-
-					<Button
-						link={`${getRelativeLocaleUrl(locale, 'parc-national')}#evenements`}
-						className="mt-10 mb-4 h-10 px-6 lg:mb-0 lg:h-12 lg:px-8">{t('DECOUVREZ_PROCHAINS_EVENEMENTS')}</Button
-					>
-				</div>
-				<HoverImageSwap
-					client:visible
-					className="lg:w-1/3"
-					rows={[
-						{
-							slots: [
-								{ src: FirstImg.src, alt: '', barClassName: 'bg-foreground' },
-								{ src: SecondImg.src, alt: '', barClassName: 'bg-foreground' }
-							],
-							defaultIndex: 0,
-							height: 'h-48'
-						},
-						{
-							slots: [{ src: ThirdImg.src, alt: '' }],
-							height: 'h-64'
-						},
-						{
-							slots: [
-								{ src: FourthImg.src, alt: '', barClassName: 'bg-secondary' },
-								{ src: FifthImg.src, alt: '', barClassName: 'bg-secondary-muted' },
-								{ src: ThirtyFourthImg.src, alt: '', barClassName: 'bg-secondary' }
-							],
-							defaultIndex: 2,
-							height: 'h-48'
-						}
-					]}
-				/>
-			</article>
-		</section>
-
-		<section class="section-default bg-primary">
+		<section class="section-default bg-primary mt-2 sm:mt-2.5 md:mt-3.5">
 			<article class="grid grid-cols-5 gap-5">
 				<div class="col-span-5 mb-5 lg:col-span-3 lg:mb-0">
 					<h2 class="pb-2 lg:pb-3">{t('SPECTACLES_A_VENIR')}</h2>
@@ -413,6 +365,54 @@ const jsonLd = {
 			<Button link={`${getRelativeLocaleUrl(locale, 'art-vivant')}#spectacles`} size={'xl'}
 				>{t('VOIR_TOUS_SPECTACLES')}</Button
 			>
+		</section>
+
+		<section class="section-default">
+			<article class="grid grid-cols-1 gap-4 lg:flex">
+				<div class="lg:w-2/3">
+					<h2 class="pb-2 lg:pb-3">{t('ESPACE_CULTURE_TITRE')}</h2>
+					<p class="distinguished pb-3 lg:pb-12">{t('ESPACE_CULTURE_INTRO')}</p>
+					<p>
+						{t('ESPACE_CULTURE_DESC_PART1')}<br /><br />
+						{t('ESPACE_CULTURE_DESC_PART2')}<br /><br />
+						{t('ESPACE_CULTURE_DESC_PART3')}<br /><br />
+						{t('ESPACE_CULTURE_DESC_PART4')}<br /><br />
+						{t('ESPACE_CULTURE_DESC_PART5')}
+					</p>
+
+					<Button
+						link={`${getRelativeLocaleUrl(locale, 'parc-national')}#evenements`}
+						className="mt-10 mb-4 h-10 px-6 lg:mb-0 lg:h-12 lg:px-8">{t('DECOUVREZ_PROCHAINS_EVENEMENTS')}</Button
+					>
+				</div>
+				<HoverImageSwap
+					client:visible
+					className="lg:w-1/3"
+					rows={[
+						{
+							slots: [
+								{ src: FirstImg.src, alt: '', barClassName: 'bg-foreground' },
+								{ src: SecondImg.src, alt: '', barClassName: 'bg-foreground' }
+							],
+							defaultIndex: 0,
+							height: 'h-48'
+						},
+						{
+							slots: [{ src: ThirdImg.src, alt: '' }],
+							height: 'h-64'
+						},
+						{
+							slots: [
+								{ src: FourthImg.src, alt: '', barClassName: 'bg-secondary' },
+								{ src: FifthImg.src, alt: '', barClassName: 'bg-secondary-muted' },
+								{ src: ThirtyFourthImg.src, alt: '', barClassName: 'bg-secondary' }
+							],
+							defaultIndex: 2,
+							height: 'h-48'
+						}
+					]}
+				/>
+			</article>
 		</section>
 
 		{
