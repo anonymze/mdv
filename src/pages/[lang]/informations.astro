@@ -5,7 +5,6 @@ import { findGlobal } from '@/api/payload'
 import FirstImg from '@/assets/imgs/info/1.webp'
 import SecondImg from '@/assets/imgs/info/2.webp'
 import ThirdImg from '@/assets/imgs/info/3.webp'
-import EquipeImg from '@/assets/imgs/info/4.webp'
 import FivethImg from '@/assets/imgs/info/5.webp'
 import LayoutHome1 from '@/assets/imgs/layout_info/1.webp'
 import LayoutHome2 from '@/assets/imgs/layout_info/1.webp'
@@ -314,21 +313,12 @@ const closedDates = hours.closed_dates ?? []
 
 		<section class="section-default" id="equipe">
 			<article>
-				<div class="grid grid-cols-1 gap-6 pb-8 lg:grid-cols-2 lg:gap-10 lg:pb-16">
+				<div class="pb-8 lg:pb-16">
 					<div class="flex flex-col">
 						<h2 class="text-primary pb-2 lg:pb-3">{t('L_EQUIPE')}</h2>
 						<p class="distinguished pb-8 lg:pb-12">{t('EQUIPE_INTRO')}</p>
 						<p>{t('EQUIPE_DESC')}</p>
 					</div>
-
-					<MyImage
-						src={EquipeImg}
-						alt=""
-						width={700}
-						height={350}
-						layout="fullWidth"
-						class="h-full! w-full object-cover"
-					/>
 				</div>
 			</article>
 		</section>
